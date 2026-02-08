@@ -1,0 +1,17 @@
+# --- Security (WAJIB) ---
+secrets.h
+src/secrets.h
+
+# --- Arduino / PlatformIO ---
+.pio/
+.pioenvs/
+.piolibdeps/
+*.bin
+*.elf
+*.hex
+*.map
+
+# --- VS Code & System Junk ---
+.vscode/
+.DS_Store
+Thumbs.db
